@@ -30,13 +30,13 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),
+      home: const FocalHomeScreen(title: 'Flutter Demo Home Page'),
     );
   }
 }
 
-class MyHomePage extends StatefulWidget {
-  const MyHomePage({super.key, required this.title});
+class FocalHomeScreen extends StatefulWidget {
+  const FocalHomeScreen({super.key, required this.title});
 
   // This widget is the home page of your application. It is stateful, meaning
   // that it has a State object (defined below) that contains fields that affect
@@ -50,10 +50,10 @@ class MyHomePage extends StatefulWidget {
   final String title;
 
   @override
-  State<MyHomePage> createState() => _MyHomePageState();
+  State<FocalHomeScreen> createState() => _FocalHomeScreenState();
 }
 
-class _MyHomePageState extends State<MyHomePage> {
+class _FocalHomeScreenState extends State<FocalHomeScreen> {
   int _counter = 0;
 
   void _incrementCounter() {
@@ -104,6 +104,7 @@ class _MyHomePageState extends State<MyHomePage> {
           // wireframe for each widget.
           mainAxisAlignment: .center,
           children: [
+            Text("heelo form the oifcla students"),
             const Text('You have pushed the button this many times:'),
             Text(
               '$_counter',
@@ -120,3 +121,4 @@ class _MyHomePageState extends State<MyHomePage> {
     );
   }
 }
+// ai form the auth section branch
